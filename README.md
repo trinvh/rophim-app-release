@@ -1,5 +1,27 @@
 # RoPhim App Releases
 
+---
+
+## IMPORTANT NOTICE / THÔNG BÁO QUAN TRỌNG
+
+### English
+
+**This application is strictly private and is NOT shared, distributed, or made available to any third party. The author has no intention of sharing this software with anyone, now or in the future.**
+
+Any individual who obtains, copies, redistributes, or shares this application — whether in whole or in part, in any form or by any means — does so **entirely at their own risk and bears full legal responsibility** for their actions and any consequences that may arise. The author **explicitly disclaims all responsibility** for any use, distribution, or modification carried out by unauthorized parties.
+
+**If you are not the author of this application, you are not authorized to use it.**
+
+### Tiếng Việt
+
+**Ứng dụng này hoàn toàn mang tính riêng tư và KHÔNG được chia sẻ, phân phối hay cung cấp cho bất kỳ bên thứ ba nào. Tác giả không có ý định chia sẻ phần mềm này với bất kỳ ai, hiện tại cũng như trong tương lai.**
+
+Bất kỳ cá nhân nào lấy, sao chép, phân phối lại hoặc chia sẻ ứng dụng này — dù toàn bộ hay một phần, dưới bất kỳ hình thức hay phương tiện nào — đều **tự chịu hoàn toàn mọi rủi ro và trách nhiệm pháp lý** về hành vi của mình cũng như mọi hậu quả có thể phát sinh. Tác giả **miễn trừ rõ ràng mọi trách nhiệm** đối với bất kỳ việc sử dụng, phân phối hay chỉnh sửa nào được thực hiện bởi các bên không được phép.
+
+**Nếu bạn không phải là tác giả của ứng dụng này, bạn không được phép sử dụng nó.**
+
+---
+
 ## About / Giới thiệu
 
 RoPhim is a personal movie streaming application built with Flutter, designed for Android TV and mobile devices. It aggregates content from publicly available Vietnamese movie streaming backends and provides a clean, ad-free viewing experience.
